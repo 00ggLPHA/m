@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Simply Secure IT Services - شركة متخصصة في الحلول الأمنية السيبرانية">
+    <title>Simply Secure IT Services - حماية شاملة للأنظمة الرقمية</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- رسالة الترحيب التفاعلية -->
+    <div id="welcomeModal" class="welcome-modal">
+        <div class="welcome-content">
+            <div class="welcome-icon">🛡️</div>
+            <h1 class="welcome-title">مرحباً بكم في Simply Secure IT Services</h1>
+            <p class="welcome-message">
+                أنا <span class="highlight">محمد فياض المساعيد</span>، 
+                أتشرف بخدمتكم في شركة <strong>Simply Secure IT Services</strong>
+            </p>
+            <p class="welcome-submessage">
+                يسعدني أن أقدم لكم هذا الموقع المتكامل الذي يوفر جميع احتياجات شركتكم 
+                في مجال الأمن السيبراني والحماية الرقمية
+            </p>
+            <button id="closeWelcome" class="welcome-btn">ابدأ الرحلة</button>
+        </div>
+    </div>
+
+    <!-- شريط التنقل -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <span class="logo-icon">🛡️</span>
+                <span class="logo-text">Simply Secure IT</span>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link active">الرئيسية</a></li>
+                <li><a href="#services" class="nav-link">الخدمات</a></li>
+                <li><a href="#solutions" class="nav-link">الحلول</a></li>
+                <li><a href="#about" class="nav-link">من نحن</a></li>
+                <li><a href="#contact" class="nav-link">اتصل بنا</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- القسم الرئيسي -->
+    <section id="home" class="hero">
+        <div class="hero-background">
+            <div class="particles" id="particles"></div>
+        </div>
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title animate-fade-in">
+                    حماية <span class="gradient-text">شاملة</span> لبيئتك الرقمية
+                </h1>
+                <p class="hero-subtitle animate-fade-in-delay">
+                    نحمي شبكاتك وأنظمتك السحابية وتطبيقاتك من التهديدات السيبرانية المتطورة
+                </p>
+                <div class="hero-buttons animate-fade-in-delay-2">
+                    <a href="#solutions" class="btn btn-primary">اكتشف الحلول</a>
+                    <a href="#contact" class="btn btn-secondary">تواصل معنا</a>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span></span>
+        </div>
+    </section>
+
+    <!-- قسم الخدمات -->
+    <section id="services" class="services">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">خدماتنا المتخصصة</h2>
+                <p class="section-subtitle">حلول أمنية شاملة مصممة خصيصاً لاحتياجاتك</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card" data-aos="fade-up">
+                    <div class="service-icon">🔥</div>
+                    <h3 class="service-title">جدران الحماية</h3>
+                    <p class="service-description">
+                        حماية متقدمة لشبكاتك من التسللات والهجمات السيبرانية
+                        باستخدام أحدث تقنيات جدران الحماية الذكية
+                    </p>
+                </div>
+                <div class="service-card" data-aos="fade-up" data-delay="100">
+                    <div class="service-icon">🦠</div>
+                    <h3 class="service-title">مكافحة الفيروسات</h3>
+                    <p class="service-description">
+                        حماية شاملة من البرمجيات الخبيثة والفيروسات والبرمجيات
+                        الاقتحامية باستخدام أنظمة متطورة
+                    </p>
+                </div>
+                <div class="service-card" data-aos="fade-up" data-delay="200">
+                    <div class="service-icon">🔍</div>
+                    <h3 class="service-title">اكتشاف التسلل</h3>
+                    <p class="service-description">
+                        مراقبة مستمرة واكتشاف فوري لأي محاولات تسلل أو
+                        أنشطة مشبوهة في أنظمتك
+                    </p>
+                </div>
+                <div class="service-card" data-aos="fade-up" data-delay="300">
+                    <div class="service-icon">🛡️</div>
+                    <h3 class="service-title">حماية نقطة النهاية</h3>
+                    <p class="service-description">
+                        حماية متكاملة لجميع أجهزتك ونقاط الاتصال من التهديدات
+                        المحلية والشبكية
+                    </p>
+                </div>
+                <div class="service-card" data-aos="fade-up" data-delay="400">
+                    <div class="service-icon">☁️</div>
+                    <h3 class="service-title">حماية السحابة</h3>
+                    <p class="service-description">
+                        أمان شامل للأنظمة السحابية والبيانات المخزنة في السحابة
+                        مع تشفير متقدم
+                    </p>
+                </div>
+                <div class="service-card" data-aos="fade-up" data-delay="500">
+                    <div class="service-icon">🌐</div>
+                    <h3 class="service-title">أمان تطبيقات الويب</h3>
+                    <p class="service-description">
+                        حماية تطبيقات الويب من الثغرات الأمنية وهجمات
+                        حقن الكود والتهديدات الأخرى
+                    </p>
+                </div>
+                <div class="service-card" data-aos="fade-up" data-delay="600">
+                    <div class="service-icon">📧</div>
+                    <h3 class="service-title">أمان البريد الإلكتروني</h3>
+                    <p class="service-description">
+                        حماية من التصيد الاحتيالي ورسائل البريد المزعجة
+                        والبرمجيات الخبيثة المرسلة عبر البريد
+                    </p>
+                </div>
+                <div class="service-card" data-aos="fade-up" data-delay="700">
+                    <div class="service-icon">🔐</div>
+                    <h3 class="service-title">الوصول الموحد الآمن</h3>
+                    <p class="service-description">
+                        نظام وصول موحد آمن للمستخدمين مع مصادقة متعددة العوامل
+                        وإدارة صلاحيات متقدمة
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم الحلول المخصصة -->
+    <section id="solutions" class="solutions">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">حلول متخصصة لتطبيق الاستثمار المالي</h2>
+                <p class="section-subtitle">
+                    نقدم حلول أمنية شاملة لحماية تطبيق Index Financial Solutions
+                </p>
+            </div>
+            <div class="solutions-content">
+                <div class="solution-main">
+                    <div class="solution-card featured">
+                        <div class="solution-header">
+                            <h3 class="solution-title">الحل الأمني المتكامل</h3>
+                            <span class="solution-badge">مخصص</span>
+                        </div>
+                        <div class="solution-body">
+                            <p class="solution-intro">
+                                نظراً لطبيعة البيانات الحساسة والمعاملات المالية في تطبيق الاستثمار،
+                                نقدم حزمة أمنية متكاملة تضمن:
+                            </p>
+                            <ul class="solution-features">
+                                <li>
+                                    <span class="feature-icon">🔒</span>
+                                    <div>
+                                        <strong>تشفير متقدم للمعاملات:</strong>
+                                        جميع المعاملات المالية محمية بتشفير AES-256
+                                    </div>
+                                </li>
+                                <li>
+                                    <span class="feature-icon">🔄</span>
+                                    <div>
+                                        <strong>حماية التحديثات الفورية:</strong>
+                                        تأمين اتصالات الوقت الفعلي مع سوق الأوراق المالية
+                                    </div>
+                                </li>
+                                <li>
+                                    <span class="feature-icon">👤</span>
+                                    <div>
+                                        <strong>مصادقة متعددة العوامل:</strong>
+                                        نظام مصادقة قوي للمستخدمين يضمن حماية الحسابات
+                                    </div>
+                                </li>
+                                <li>
+                                    <span class="feature-icon">📊</span>
+                                    <div>
+                                        <strong>مراقبة شاملة:</strong>
+                                        مراقبة مستمرة لأنشطة المستخدمين والكشف عن السلوكيات المشبوهة
+                                    </div>
+                                </li>
+                                <li>
+                                    <span class="feature-icon">🛡️</span>
+                                    <div>
+                                        <strong>حماية من هجمات DDoS:</strong>
+                                        حماية من هجمات الحرمان من الخدمة للحفاظ على استمرارية التطبيق
+                                    </div>
+                                </li>
+                                <li>
+                                    <span class="feature-icon">💾</span>
+                                    <div>
+                                        <strong>نسخ احتياطي آمن:</strong>
+                                        نسخ احتياطي مشفر للبيانات مع خطة استعادة كوارث
+                                    </div>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="security-threats">
+                    <h3 class="threats-title">التهديدات المحتملة والحلول</h3>
+                    <div class="threats-grid">
+                        <div class="threat-card">
+                            <div class="threat-icon danger">⚠️</div>
+                            <h4>هجمات التصيد</h4>
+                            <p>حماية متقدمة مع تدريب المستخدمين</p>
+                        </div>
+                        <div class="threat-card">
+                            <div class="threat-icon danger">🔓</div>
+                            <h4>اختراق البيانات</h4>
+                            <p>تشفير متعدد الطبقات</p>
+                        </div>
+                        <div class="threat-card">
+                            <div class="threat-icon danger">⚡</div>
+                            <h4>هجمات الحقن</h4>
+                            <p>فلترة وتحقق من جميع المدخلات</p>
+                        </div>
+                        <div class="threat-card">
+                            <div class="threat-icon danger">🎯</div>
+                            <h4>هجمات التلاعب</h4>
+                            <p>حماية من التلاعب بالأسعار والبيانات</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم من نحن -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2 class="section-title">Simply Secure IT Services</h2>
+                    <p class="about-description">
+                        نحن شركة رائدة في مجال الأمن السيبراني والحماية الرقمية، 
+                        متخصصون في توفير حلول أمنية شاملة للشركات والمؤسسات.
+                    </p>
+                    <p class="about-description">
+                        تتميز شركتنا بخبرة واسعة في تطوير برامج الأمن السيبراني 
+                        بما في ذلك جدران الحماية ومكافحة الفيروسات واكتشاف حالات 
+                        التسلل وتوفير الحماية وأمان نقطة النهاية.
+                    </p>
+                    <div class="stats">
+                        <div class="stat-item">
+                            <div class="stat-number">1000+</div>
+                            <div class="stat-label">عميل راضٍ</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">99.9%</div>
+                            <div class="stat-label">معدل الحماية</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">24/7</div>
+                            <div class="stat-label">دعم فني</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-visual">
+                    <div class="visual-card">
+                        <div class="visual-icon">🛡️</div>
+                        <h3>مهمتنا</h3>
+                        <p>حماية بيئاتك الرقمية من جميع التهديدات السيبرانية</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم اتصل بنا -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">تواصل معنا</h2>
+                <p class="section-subtitle">نحن هنا لمساعدتك في حماية أعمالك</p>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="info-card">
+                        <div class="info-icon">📧</div>
+                        <h3>البريد الإلكتروني</h3>
+                        <p>info@simplysecure-it.com</p>
+                    </div>
+                    <div class="info-card">
+                        <div class="info-icon">📱</div>
+                        <h3>الهاتف</h3>
+                        <p>+966 50 123 4567</p>
+                    </div>
+                    <div class="info-card">
+                        <div class="info-icon">📍</div>
+                        <h3>العنوان</h3>
+                        <p>المملكة العربية السعودية</p>
+                    </div>
+                </div>
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <input type="text" id="name" placeholder="الاسم الكامل" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" placeholder="البريد الإلكتروني" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="tel" id="phone" placeholder="رقم الهاتف">
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" rows="5" placeholder="رسالتك" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">إرسال الرسالة</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- التذييل -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Simply Secure IT Services</h3>
+                    <p>حماية شاملة لبيئتك الرقمية</p>
+                </div>
+                <div class="footer-section">
+                    <h4>الخدمات</h4>
+                    <ul>
+                        <li><a href="#services">جدران الحماية</a></li>
+                        <li><a href="#services">مكافحة الفيروسات</a></li>
+                        <li><a href="#services">حماية السحابة</a></li>
+                        <li><a href="#services">أمان التطبيقات</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>روابط سريعة</h4>
+                    <ul>
+                        <li><a href="#home">الرئيسية</a></li>
+                        <li><a href="#about">من نحن</a></li>
+                        <li><a href="#solutions">الحلول</a></li>
+                        <li><a href="#contact">اتصل بنا</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>تابعنا</h4>
+                    <div class="social-links">
+                        <a href="#" class="social-link">LinkedIn</a>
+                        <a href="#" class="social-link">Twitter</a>
+                        <a href="#" class="social-link">Facebook</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Simply Secure IT Services. جميع الحقوق محفوظة.</p>
+                <p class="developer-credit">
+                    تطوير الموقع: <strong>محمد فياض المساعيد</strong> 🚀
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
